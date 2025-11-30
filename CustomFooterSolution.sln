@@ -1,0 +1,36 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36717.8
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "FooterLibrary", "FooterLibrary\FooterLibrary.csproj", "{34B252EF-ABAA-6A61-5CA6-A486C1E9AE6E}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "AppFooterTagHelperSample", "AppFooterTagHelperSample\AppFooterTagHelperSample.csproj", "{7172A6CB-7D90-D06F-29C2-6831FBF3D685}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Solution Items", "Solution Items", "{089100B1-113F-4E66-888A-E83F3999EAFD}"
+	ProjectSection(SolutionItems) = preProject
+		readme.md = readme.md
+	EndProjectSection
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{34B252EF-ABAA-6A61-5CA6-A486C1E9AE6E}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{34B252EF-ABAA-6A61-5CA6-A486C1E9AE6E}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{34B252EF-ABAA-6A61-5CA6-A486C1E9AE6E}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{34B252EF-ABAA-6A61-5CA6-A486C1E9AE6E}.Release|Any CPU.Build.0 = Release|Any CPU
+		{7172A6CB-7D90-D06F-29C2-6831FBF3D685}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{7172A6CB-7D90-D06F-29C2-6831FBF3D685}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{7172A6CB-7D90-D06F-29C2-6831FBF3D685}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{7172A6CB-7D90-D06F-29C2-6831FBF3D685}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {1750B709-69F2-4D70-8779-6DA533E44BA5}
+	EndGlobalSection
+EndGlobal
